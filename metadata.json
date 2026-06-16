@@ -1,0 +1,8 @@
+{
+  "name": "Vivi_Amor_1.3",
+  "description": "",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
